@@ -33,7 +33,7 @@
     "mcp-use": "^1.22.3",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
-    "react-router": "^7.13.0",
+    "react-router": "^7.18.5",
     "tailwindcss": "^4.2.0",
     "zod": "4.3.5"
   },
